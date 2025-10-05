@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prevención del Grooming</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/instagram.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <header id="header">
+        <div class="particles" id="particles"></div>
+        <h1><i class="fas fa-shield-alt"></i> Prevención del Grooming</h1>
+        <p>Genera mensajes preventivos y visualiza cómo se difunden los mensajes positivos.</p>
+    </header>
+
+    <div class="main-container">
+        <main>
+            <!-- Generador de mensajes -->
+            <div class="card">
+                <h2><i class="fas fa-comment-alt"></i> Generador de Mensajes Preventivos</h2>
+                <p>Haz clic para recibir un mensaje de prevención contra el grooming:</p>
+                <button onclick="generarMensaje()" id="btn-generar">
+                    <i class="fas fa-sync-alt"></i> Generar mensaje
+                </button>
+                <div id="mensaje"><span></span></div>
+            </div>
+
+            <!-- Sección de video -->
+            <div class="card">
+                <h2><i class="fas fa-video"></i> Video Educativo</h2>
+                <p>Mira este video educativo sobre prevención del grooming:</p>
+                
+                <div class="video-container">
+                    <video controls style="width: 100%; max-width: 600px; border-radius: 12px;">
+                        <source src="assets/Internet Segura - Grooming.mp4" type="video/mp4">
+                        Tu navegador no soporta el elemento de video.
+                    </video>
+                    <div class="video-info">
+                        <h3>Internet Segura - Prevención del Grooming</h3>
+                        <p>Aprende a identificar y prevenir situaciones de grooming en internet.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Información adicional -->
+            <div class="card">
+                <h2><i class="fas fa-lightbulb"></i> Consejos de Seguridad</h2>
+                <ul class="consejos-list">
+                    <li><i class="fas fa-lock"></i> No compartas fotos íntimas ni información personal con desconocidos.</li>
+                    <li><i class="fas fa-ban"></i> Si alguien mayor insiste en hablar de temas sexuales, bloquéalo y repórtalo.</li>
+                    <li><i class="fas fa-user-friends"></i> Habla siempre con un adulto de confianza si algo te incomoda en internet.</li>
+                    <li><i class="fas fa-heart"></i> Recuerda: tu seguridad está primero.</li>
+                </ul>
+            </div>
+        </main>
+    </div>
+
+    <!-- Botón flotante de mensajes -->
+    <button class="ig-floating-button has-notification" id="igFloatingButton" onclick="toggleChat()">
+        <i class="fas fa-comment-dots"></i>
+    </button>
+
+    <!-- Simulador de Instagram -->
+    <div class="instagram-simulator" id="instagramSimulator">
+        <div class="ig-header">
+            <button class="ig-back-btn" onclick="toggleChat()">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="ig-profile-pic">👤</div>
+            <div class="ig-user-info">
+                <div class="ig-username">cargando...</div>
+                <div class="ig-status" id="igStatus">En línea • Instagram</div>
+            </div>
+            <div class="ig-actions">
+                <button class="ig-action-btn" onclick="videoCall()">
+                    <i class="fas fa-video"></i>
+                </button>
+                <button class="ig-action-btn" onclick="showBlockOptions()">
+                    <i class="fas fa-info-circle"></i>
+                </button>
+            </div>
+        </div>
+        
+        <div class="ig-chat-container" id="igChat">
+            <!-- Los mensajes se agregarán aquí dinámicamente -->
+        </div>
+        
+        <div class="ig-input-area">
+            <div class="ig-input-wrapper">
+                <button class="ig-emoji-btn">
+                    <i class="far fa-smile"></i>
+                </button>
+                <input type="text" class="ig-input" placeholder="Mensaje..." id="igInput" onkeypress="handleInputKeypress(event)">
+                <button class="ig-camera-btn">
+                    <i class="far fa-image"></i>
+                </button>
+                <button class="ig-gallery-btn">
+                    <i class="far fa-heart"></i>
+                </button>
+                <button class="ig-send-btn" onclick="sendMessage()" id="igSendBtn">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- SCRIPTS EN ORDEN CORRECTO -->
+    <script src="js/perfiles-groomer.js"></script>
+    <script src="js/groomer-ia.js"></script>
+    <script src="js/sistema-interaccion.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/mensajes.js"></script>
+    <script src="js/particulas.js"></script>
+</body>
+</html>
